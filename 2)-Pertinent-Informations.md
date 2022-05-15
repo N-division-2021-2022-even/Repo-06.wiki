@@ -45,8 +45,7 @@ This machine serves stationery items of your choice. The machine has the capabil
 This machine serves stationery items of your choice. The machine has the capability to manage your inventory and provide reports by each user or stationery item dispensed. 
 
 **An imaginary design for machine is shown in below image.**
-
- 
+![image](https://user-images.githubusercontent.com/105417732/168481737-60e5933b-a3e8-4ae6-9ae0-75c2efa0a824.png)
 
 
 
