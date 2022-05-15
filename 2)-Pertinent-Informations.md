@@ -25,7 +25,7 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 ## NEED STATEMENT:
 A company plans to increase its employees' productivity by installing automated bots that ease tasks like bringing stationery items when stationary runs out. 
 ***
-**Name:** Anant Chaudhary **Roll No.** 1446 **Team:** 06
+**Name:** Noorjahan **Roll No.** 1446 **Team:** 06
 ## SOLUTIONS:
 |S.No.|Topic|Reference Link|
 |--|-----------------------------------|--------------------------------|
@@ -35,8 +35,7 @@ A company plans to increase its employees' productivity by installing automated 
 |4.|Conveyor belt basic ideas|https://youtu.be/8Vnoso8rhaw|
 ***
 ## FUNCTIONS:
-The machine will work on push and pulling mechanism and will pull the lid of the hole done for dropping items on the conveyor belt. Then after closing the lid it will push the items on the covered hole, and the user will be governing from app what item he/she wants.
-
+yahan se continue karo
 **Images below will clearly show how the machine will work.**
 
 
