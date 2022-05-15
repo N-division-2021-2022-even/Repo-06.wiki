@@ -49,6 +49,7 @@ This machine serves stationery items of your choice. The machine has the capabil
 
 ## PERTINENT INFORMATION 4
 **Name:** Maithili M **Roll No.** 1465 **Team:** 06
+## SOLUTIONS
 |Sl No.|Topic|Reference Link|
 |--|-------------------------------------|------------------------------------|
 |1.|Mechanism of pencil droping|https://youtu.be/cUgAzkDCQwA|
