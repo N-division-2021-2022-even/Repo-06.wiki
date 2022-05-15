@@ -3,4 +3,7 @@
 ***
 ## NEED STATEMENT:
 A company plans to increase its employees' productivity by installing automated bots that ease tasks like bringing stationery items when stationary runs out. 
+***
+## SOLUTIONS:
+
 
