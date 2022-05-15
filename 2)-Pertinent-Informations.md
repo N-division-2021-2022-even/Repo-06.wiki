@@ -29,7 +29,7 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 |--|-----------------------------------|--------------------------------|
 |1.|Pressing mechanism for pencil,pen and eraser dropping |https://youtu.be/Y5bs2gIgreg|
 |2.|Bluetooth app controlling to drop pencil,eraser...|https://youtu.be/aM2ktMKAunw|
-|4.|Conveyor belt basic ideas|https://youtu.be/8Vnoso8rhaw|
+|3.|Model design |https://youtu.be/bBb0YHlF7Fc|
 ***
 ## FUNCTIONS:
 yahan se continue karo
