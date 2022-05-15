@@ -32,7 +32,7 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 |3.|Model design |https://youtu.be/bBb0YHlF7Fc|
 ***
 ## FUNCTIONS:
-yahan se continue karo
+This machine serves stationery items of your choice. The machine has the capability to manage your inventory and provide reports by each user or stationery item dispensed. 
 
 **Images below will clearly show how the machine will work.**
 
