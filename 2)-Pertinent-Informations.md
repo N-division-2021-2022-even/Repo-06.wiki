@@ -28,8 +28,7 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 |S.No.|Topic|Reference Link|
 |--|-----------------------------------|--------------------------------|
 |1.|Pressing mechanism for pencil,pen and eraser dropping |https://youtu.be/Y5bs2gIgreg|
-|2.|Vending for eraser or sharpener|https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/|
-|3.|Bluetooth app controlling to drop pencil,eraser...|https://youtu.be/evVRCL9-TWs|
+|2.|Bluetooth app controlling to drop pencil,eraser...|https://youtu.be/aM2ktMKAunw|
 |4.|Conveyor belt basic ideas|https://youtu.be/8Vnoso8rhaw|
 ***
 ## FUNCTIONS:
