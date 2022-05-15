@@ -19,10 +19,20 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 **Images below will clearly show how the machine will work.**
 
 ![photo_2022-05-15_16-06-17](https://user-images.githubusercontent.com/105417732/168468575-bc611960-b30c-42d4-a3e4-5e149e2c95ea.jpg)
-## PERTINENT INFORMATION 2)
-
 ***
-
+## PERTINENT INFORMATION 2
+**Name:** Lokesh Pandey **Roll No.** 1433 **Team:** 06
+## Solutions:
+|S.No.|Topic|Reference Link|
+|--|-----------------------------------|--------------------------------|
+|1.|conveyor belt|https://www.youtube.com/watch?v=pGn9ggERcdI|
+|2.|conveyor belt|https://www.youtube.com/watch?v=o7VVmtX7SKs|
+|3.|database|https://www.youtube.com/watch?v=pbtoCktlX1Y|
+|4.|Rfid Reader|https://www.youtube.com/watch?v=KQiVLEhzzV0|
+## Functions 
+This machine serves stationery items of your choice. The machine has the capability to manage your inventory and provide reports by each user or stationery item dispensed.
+***
+## PERTINENT INFORMATION 3
 **Name:** Noorjahan **Roll No.** 1433 **Team:** 06
 ## SOLUTIONS:
 |S.No.|Topic|Reference Link|
@@ -35,6 +45,8 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 This machine serves stationery items of your choice. The machine has the capability to manage your inventory and provide reports by each user or stationery item dispensed. 
 
 **An imaginary design for machine is shown in below image.**
+
+ 
 
 
 
