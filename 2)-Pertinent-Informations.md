@@ -36,5 +36,5 @@ This machine serves stationery items of your choice. The machine has the capabil
 
 **Images below will clearly show how the machine will work.**
 
-![photo_2022-05-15_16-06-17](https://user-images.githubusercontent.com/105417732/168468575-bc611960-b30c-42d4-a3e4-5e149e2c95ea.jpg)
+
 
