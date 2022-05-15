@@ -19,7 +19,7 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 **Images below will clearly show how the machine will work.**
 
 ![photo_2022-05-15_16-06-17](https://user-images.githubusercontent.com/105417732/168468575-bc611960-b30c-42d4-a3e4-5e149e2c95ea.jpg)
-## PERTINENT INFORMATION 2g)
+## PERTINENT INFORMATION 2)
 
 ***
 
@@ -27,14 +27,14 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 ## SOLUTIONS:
 |S.No.|Topic|Reference Link|
 |--|-----------------------------------|--------------------------------|
-|1.|Pressing mechanism for pencil,pen and eraser dropping |https://youtu.be/Y5bs2gIgreg|
+|1.|Mechanism for dropping|https://youtu.be/Y5bs2gIgreg|
 |2.|Bluetooth app controlling to drop pencil,eraser...|https://youtu.be/aM2ktMKAunw|
 |3.|Model design |https://youtu.be/bBb0YHlF7Fc|
 ***
 ## FUNCTIONS:
 This machine serves stationery items of your choice. The machine has the capability to manage your inventory and provide reports by each user or stationery item dispensed. 
 
-**Images below will clearly show how the machine will work.**
+**A imaginary design for machine is shown in below image.**
 
 
 
