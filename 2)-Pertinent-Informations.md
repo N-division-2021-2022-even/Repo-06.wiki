@@ -34,7 +34,7 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 ## FUNCTIONS:
 This machine serves stationery items of your choice. The machine has the capability to manage your inventory and provide reports by each user or stationery item dispensed. 
 
-**A imaginary design for machine is shown in below image.**
+**An imaginary design for machine is shown in below image.**
 
 
 
