@@ -34,6 +34,7 @@ The machine will work on push and pulling mechanism and will pull the lid of the
 ***
 ## FUNCTIONS:
 yahan se continue karo
+
 **Images below will clearly show how the machine will work.**
 
 
