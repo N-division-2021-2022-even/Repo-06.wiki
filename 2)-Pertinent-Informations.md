@@ -47,5 +47,15 @@ This machine serves stationery items of your choice. The machine has the capabil
 **An imaginary design for machine is shown in below image.**
 ![image](https://user-images.githubusercontent.com/105417732/168481737-60e5933b-a3e8-4ae6-9ae0-75c2efa0a824.png)
 
-
+## PERTINENT INFORMATION 4
+**Name:** Maithili M **Roll No.** 1465 **Team:** 06
+|Sl No.|Topic|Reference Link|
+|--|-------------------------------------|------------------------------------|
+|1.|Mechanism of pencil droping|https://youtu.be/cUgAzkDCQwA|
+|2.|Mechanism of conveyer belt|https://youtu.be/WTtT92Gr1CY|
+|3.|Aurdino Based Model|https://youtu.be/BHQBsswUeT0|
+***
+## FUNCTION:
+ This machine is used to easily provide the stationery items (like a pen, pencil or eraser) to the employees in any institution when there is a need of it. We can also keep a track of stationery items dispensed.
+Our machine is planned to be working by the pull and push mechanism and the rolling mechanism of the conveyer belt. 
 
