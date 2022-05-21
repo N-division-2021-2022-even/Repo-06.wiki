@@ -11,4 +11,25 @@
 ***
 ## 2.2 FUNCTION TREE
 ![Screenshot from 2022-05-21 15-40-52](https://user-images.githubusercontent.com/105417732/169647001-24ad73aa-3922-4469-96cf-6c8ad2ae2d2b.png)
+***
+### 2.3 SUBSYSTEM IDENTIFYING
+|S No.|SUBSYSTEM|
+|---|-------------------------------|
+|1.|Stationery dropping unit|
+|2.|Stationery moving unit|
+|3.|Indication unit|
+***
+## 2.4 MORPHOLOGICAL CHART
+| Serial No. | Subfunctions                     | Means 1             | Means 2              | Means 3               |
+|------------|----------------------------------|---------------------|----------------------|-----------------------|
+| 1.         | hole opening for pencil dropping | spring mechanism| push mechanism       | flap opening          |
+| 2.         | pencil dropping mechanism        | using gravity       | using vacumn         | using push mechanism  |
+| 3.         | mechanism for commuting the item | using conveyor belt | using push mechanism | using slide mechanism |
+| 4.         | indication mechanism             | LED indicator       | buzzer indicator     | voice indicator       |
+| 5.         | mechanism used inside the case   | push mechanism      | roll mechanism       | slide mechanism       |
+***
+## 2.5 CONCEPT GENERATION
+# Concept 01
+![concept](https://user-images.githubusercontent.com/105417732/169647777-9f1afd44-d1e8-4e5a-969b-9d00c768237e.jpg)
+
 
