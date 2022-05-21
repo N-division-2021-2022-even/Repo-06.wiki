@@ -10,4 +10,5 @@
 |6.|Indicate the process completion|
 ***
 ## 2.2 FUNCTION TREE
+![Screenshot from 2022-05-21 15-40-52](https://user-images.githubusercontent.com/105417732/169647001-24ad73aa-3922-4469-96cf-6c8ad2ae2d2b.png)
 
