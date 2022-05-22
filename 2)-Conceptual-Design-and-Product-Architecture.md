@@ -21,8 +21,8 @@
 ***
 ## 2.4 MORPHOLOGICAL CHART
 | Serial No. | Subfunctions                     | Means 1             | Means 2              | Means 3               |
-|------------|----------------------------------|---------------------|----------------------|-----------------------|
-| 1.         | hole opening for pencil dropping | spring mechanism| push mechanism       | flap opening          |
+|------------|----------------------------------|--------------------------------------|----------------------------------|--------------------------------|
+| 1.         | hole opening for pencil dropping | spring mechanism <br>![image](https://user-images.githubusercontent.com/105417732/169705091-3bcba8ae-9aef-4a50-8b76-c465a7758c57.png)| push mechanism <br>![image](https://user-images.githubusercontent.com/105417732/169705443-35dc1311-0b0d-4338-84f8-775296f5f54d.png)| flap opening<br>![image](https://user-images.githubusercontent.com/105417732/169705753-01a6c5aa-ab4b-42a1-aa64-3e709308ef73.png)|
 | 2.         | pencil dropping mechanism        | using gravity       | using vacumn         | using push mechanism  |
 | 3.         | mechanism for commuting the item | using conveyor belt | using push mechanism | using slide mechanism |
 | 4.         | indication mechanism             | LED indicator       | buzzer indicator     | voice indicator       |
