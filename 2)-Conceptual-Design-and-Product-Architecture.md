@@ -28,8 +28,13 @@
 | 4.         | Indication mechanism             | LED indicator<br>![image](https://user-images.githubusercontent.com/105417732/169706713-4efd3511-0792-4786-9882-0d3771a81844.png)| Buzzer indicator<br>![image](https://user-images.githubusercontent.com/105417732/169706733-3d024a15-95d7-4986-a75c-03f8c3cbd4d3.png)| Voice indicator<br>![image](https://user-images.githubusercontent.com/105417732/169706923-bc3a1cec-93a9-41b4-ae93-68fd858f3ab3.png)|
 | 5.         | Mechanism used inside the case   | Push mechanism<br>![image](https://user-images.githubusercontent.com/105417732/169706958-97c36e43-2b14-4201-ad36-6df0ed5aa1b5.png)| Roll mechanism <br>![image](https://user-images.githubusercontent.com/105417732/169707017-6198832f-7803-49c8-88bb-a7c0814bfa85.png)| Slide mechanism<br>![image](https://user-images.githubusercontent.com/105417732/169707226-4e50c9c2-0869-4f82-ab39-1341751050db.png)|
 ***
-## 2.5 CONCEPT GENERATION
-# Concept 01
+# 2.5 CONCEPT GENERATION
+## Concept 01
 ![concept](https://user-images.githubusercontent.com/105417732/169647777-9f1afd44-d1e8-4e5a-969b-9d00c768237e.jpg)
-
+## Concept 2
+![photo_2022-05-23_09-49-36](https://user-images.githubusercontent.com/104666550/169742908-9074d6e4-55c9-4e9d-8e12-b79c7108957f.jpg)
+## Concept 3
+![maithili](https://user-images.githubusercontent.com/104666550/169743173-2d1fc1ae-489b-472b-92dd-63470e4abf45.jpg)
+## Concept 4
+![noor](https://user-images.githubusercontent.com/104666550/169743055-b3a81d7d-00d7-427c-8ce6-d8ae76d4bfd2.jpg)
 
