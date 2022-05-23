@@ -12,14 +12,17 @@
 ## 2.2 FUNCTION TREE
 ![Screenshot from 2022-05-21 15-40-52](https://user-images.githubusercontent.com/105417732/169647001-24ad73aa-3922-4469-96cf-6c8ad2ae2d2b.png)
 ***
-### 2.3 SUBSYSTEM IDENTIFYING
+## 2.3 FUNCTION CLUSTERING
+![Screenshot from 2022-05-23 10-26-57](https://user-images.githubusercontent.com/105417732/169746632-b8b11683-d7e6-4245-b65a-189dab3bffe7.png)
+***
+### 2.4 SUBSYSTEM IDENTIFYING
 |S No.|SUBSYSTEM|
 |---|-------------------------------|
 |1.|Stationery dropping unit|
 |2.|Stationery moving unit|
 |3.|Indication unit|
 ***
-## 2.4 MORPHOLOGICAL CHART
+## 2.5 MORPHOLOGICAL CHART
 | Serial No. | Subfunctions                     | Means 1             | Means 2              | Means 3               |
 |------------|----------------------------------|--------------------------------------|----------------------------------|--------------------------------|
 | 1.         | Hole opening for pencil dropping | Spring mechanism <br>![image](https://user-images.githubusercontent.com/105417732/169705091-3bcba8ae-9aef-4a50-8b76-c465a7758c57.png)| Push mechanism <br>![image](https://user-images.githubusercontent.com/105417732/169705443-35dc1311-0b0d-4338-84f8-775296f5f54d.png)| Flap opening<br>![image](https://user-images.githubusercontent.com/105417732/169705753-01a6c5aa-ab4b-42a1-aa64-3e709308ef73.png)|
@@ -28,7 +31,7 @@
 | 4.         | Indication mechanism             | LED indicator<br>![image](https://user-images.githubusercontent.com/105417732/169706713-4efd3511-0792-4786-9882-0d3771a81844.png)| Buzzer indicator<br>![image](https://user-images.githubusercontent.com/105417732/169706733-3d024a15-95d7-4986-a75c-03f8c3cbd4d3.png)| Voice indicator<br>![image](https://user-images.githubusercontent.com/105417732/169706923-bc3a1cec-93a9-41b4-ae93-68fd858f3ab3.png)|
 | 5.         | Mechanism used inside the case   | Push mechanism<br>![image](https://user-images.githubusercontent.com/105417732/169706958-97c36e43-2b14-4201-ad36-6df0ed5aa1b5.png)| Roll mechanism <br>![image](https://user-images.githubusercontent.com/105417732/169707017-6198832f-7803-49c8-88bb-a7c0814bfa85.png)| Slide mechanism<br>![image](https://user-images.githubusercontent.com/105417732/169707226-4e50c9c2-0869-4f82-ab39-1341751050db.png)|
 ***
-# 2.5 CONCEPT GENERATION
+# 2.6 CONCEPT GENERATION
 ## Concept 01
 ![concept](https://user-images.githubusercontent.com/105417732/169647777-9f1afd44-d1e8-4e5a-969b-9d00c768237e.jpg)
 ## Concept 2
