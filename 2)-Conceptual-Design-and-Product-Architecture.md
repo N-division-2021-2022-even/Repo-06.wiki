@@ -33,7 +33,7 @@
 ***
 # 2.6 CONCEPT GENERATION
 ## Concept 01
-![concept](https://user-images.githubusercontent.com/105417732/169647777-9f1afd44-d1e8-4e5a-969b-9d00c768237e.jpg)
+![image](https://user-images.githubusercontent.com/105417732/170448418-65531c6e-2e4f-4e7b-bfaa-c6a2e454f0c5.png)
 ## Concept 2
 ![photo_2022-05-23_09-49-36](https://user-images.githubusercontent.com/104666550/169742908-9074d6e4-55c9-4e9d-8e12-b79c7108957f.jpg)
 ## Concept 3
