@@ -4,7 +4,7 @@
 2. Journals
 3. Books
 4. Online sites
-5. Local shops
+
 ### 2. What are existing solutions to the problem?
 1. There are very few such existing solutions for stationery dispensing machines.
 2. Few dispensing machines work manually rather than automatically.
