@@ -30,6 +30,7 @@
 | 1.     | Machine should be fully automatic |
 | 2.     | Machine should be semi-portable   |
 | 3.     | Machine should be user-friendly   |
+| 4.     | Machine should be easy to refill  |
 
 
 ## **Problem definition 1.1**
