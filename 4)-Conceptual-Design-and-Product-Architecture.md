@@ -39,5 +39,10 @@
 ## Concept 3
 ![maithili](https://user-images.githubusercontent.com/104666550/169743173-2d1fc1ae-489b-472b-92dd-63470e4abf45.jpg)
 ## Concept 4
-![noor](https://user-images.githubusercontent.com/104666550/169743055-b3a81d7d-00d7-427c-8ce6-d8ae76d4bfd2.jpg)
+![photo_2022-05-30_08-17-21](https://user-images.githubusercontent.com/104666550/170908235-c5c3fd6a-0459-4df7-9ff8-4b1f5c05adeb.jpg)
+## PUGH Chart and final concept
+![Screenshot (146](https://user-images.githubusercontent.com/104666550/170907851-b7369502-7f6f-4f81-a40b-9b5375cdf1ec.png)
+### final Concept
+![photo_2022-05-29_23-54-58](https://user-images.githubusercontent.com/105417732/170885878-351a5091-09f9-41e6-960f-d23a0a16aefd.jpg)
+
 
