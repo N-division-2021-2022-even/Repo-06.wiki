@@ -1,3 +1,5 @@
+# BILL OF MATERIALS
+
 | Materials       | Quantity |
 |-----------------|----------|
 | DC geared motor | 3        |
@@ -11,3 +13,11 @@
 | DC Motor        | 1        |
 | Rubber Belt     | 1        |
 | Gears           | 3        |
+
+# FLOWCHART
+
+***
+
+![Screenshot from 2022-06-25 19-57-03](https://user-images.githubusercontent.com/105417732/175777989-2951eda4-7f49-47a6-a2de-79cdcec9b529.png)
+
+
