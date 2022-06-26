@@ -12,6 +12,9 @@
 
 ![image](https://user-images.githubusercontent.com/105163098/175824347-44da21e1-ecde-4e72-af08-7c14801baaf1.png)
 
+![image](https://user-images.githubusercontent.com/105163098/175826454-ceaedd2b-3ce5-4f74-a000-e307733ba0d4.png)
+
+
 # BILL OF MATERIALS
 
 | Materials       | Quantity |
