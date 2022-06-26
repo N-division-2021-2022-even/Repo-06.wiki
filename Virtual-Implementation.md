@@ -8,6 +8,9 @@
 # 3D modelling
 
 # Circuits
+![image](https://user-images.githubusercontent.com/105163098/175824391-ce4a2988-8b29-4137-8716-ec7aa6d0e583.png)
+
+![image](https://user-images.githubusercontent.com/105163098/175824347-44da21e1-ecde-4e72-af08-7c14801baaf1.png)
 
 # BILL OF MATERIALS
 
