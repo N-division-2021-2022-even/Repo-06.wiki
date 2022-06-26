@@ -1,4 +1,9 @@
 # 2D sketches
+![image](https://user-images.githubusercontent.com/105163098/175824271-6982ed89-099c-494b-8614-20bce34a8f52.png)
+
+![image](https://user-images.githubusercontent.com/105163098/175824257-aa4e6d0f-4036-4e26-83b5-a6f993a4e7c9.png)
+
+![image](https://user-images.githubusercontent.com/105163098/175824223-62e6e496-5cc2-485e-a23e-802b81e53650.png)
 
 # 3D modelling
 
