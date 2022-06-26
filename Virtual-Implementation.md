@@ -3,7 +3,9 @@
 
 ![image](https://user-images.githubusercontent.com/105163098/175824257-aa4e6d0f-4036-4e26-83b5-a6f993a4e7c9.png)
 
-![image](https://user-images.githubusercontent.com/105163098/175824223-62e6e496-5cc2-485e-a23e-802b81e53650.png)
+![image](https://user-images.githubusercontent.com/105163098/175831188-37f38bae-b4b8-46e4-b4d4-75451e9397f6.png)
+
+![image](https://user-images.githubusercontent.com/105163098/175831204-6176246c-bb0e-4513-908f-08b217684910.png)
 
 # 3D modelling
 ![ZG37RG](https://user-images.githubusercontent.com/105163098/175829927-3a950854-00d3-4e14-8578-7a7bf136be7d.JPG)
