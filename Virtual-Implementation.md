@@ -28,11 +28,13 @@
 ## Flap
 ![flap](https://user-images.githubusercontent.com/104666550/175859469-b1fadce3-08a7-47f7-8bf9-c5e69edbc256.png)
 ## Box
+![box](https://user-images.githubusercontent.com/104666550/175862756-2b2f67b8-d0ac-42e0-b863-de6b03c34443.png)
+## Compartment
 ![dabba](https://user-images.githubusercontent.com/104666550/175858453-0d0e5cb2-d27a-458c-8d27-833bbba519f8.png)
 ## conveyor
 ![conveyor](https://user-images.githubusercontent.com/104666550/175859041-dbddef7f-a098-4d42-bd1c-c1e950349aed.png)
 ## Assembly
-![assembly](https://user-images.githubusercontent.com/104666550/175859287-873f97b4-ba04-48bc-a911-5df5ae1c1218.png)
+![final assembly](https://user-images.githubusercontent.com/104666550/175862690-e28dfacb-73a8-4add-bc10-5826cf47300f.png)
 
 
 # Circuits
