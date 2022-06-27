@@ -70,8 +70,9 @@
 # FLOWCHART
 
 ***
+![Flowchart (5)](https://user-images.githubusercontent.com/105417732/175865758-c71ce694-c475-4c76-8648-1c277559120b.jpg)
 
-![Screenshot from 2022-06-25 19-57-03](https://user-images.githubusercontent.com/105417732/175777989-2951eda4-7f49-47a6-a2de-79cdcec9b529.png)
+
 
 
 # MOTOR SIZING
