@@ -74,3 +74,13 @@
 ![Screenshot from 2022-06-25 19-57-03](https://user-images.githubusercontent.com/105417732/175777989-2951eda4-7f49-47a6-a2de-79cdcec9b529.png)
 
 
+# MOTOR SIZING
+
+1. Total weight =0.25kg.
+2. coefficient of friction between acrylic sheet and foam board=0.7.
+3. total frictional force=0.25*0.7=0.175kg.
+4. radius of action=1cm.
+5. torque generated=0.175kg-cm.
+6. torque after factor of safety=0.175*1.5=0.2625kg-cm.
+
+     ->Therefore selected motor for above calculated torque requirement is 30rpm motor.
