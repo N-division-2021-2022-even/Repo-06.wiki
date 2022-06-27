@@ -8,7 +8,31 @@
 ![image](https://user-images.githubusercontent.com/105163098/175831204-6176246c-bb0e-4513-908f-08b217684910.png)
 
 # 3D modelling
-![ZG37RG](https://user-images.githubusercontent.com/105163098/175829927-3a950854-00d3-4e14-8578-7a7bf136be7d.JPG)
+## Box
+![dabba](https://user-images.githubusercontent.com/104666550/175858453-0d0e5cb2-d27a-458c-8d27-833bbba519f8.png)
+
+## Holder
+![holder](https://user-images.githubusercontent.com/104666550/175858472-691ca0d2-9479-4b0b-a6af-b5344ba10905.png)
+
+## driver
+![driver](https://user-images.githubusercontent.com/104666550/175858985-74f4de0a-5c94-42f1-931e-4bb59e4a1647.png)
+
+## driven
+![driven](https://user-images.githubusercontent.com/104666550/175859009-a3ea0402-95c4-4ed3-97e0-f3a7d06d102f.png)
+
+## conveyor
+![conveyor](https://user-images.githubusercontent.com/104666550/175859041-dbddef7f-a098-4d42-bd1c-c1e950349aed.png)
+## Rod
+
+![rood](https://user-images.githubusercontent.com/104666550/175859684-ea1301eb-77fd-4242-9778-19b713f7d8ae.png)
+
+## Glass
+![glass](https://user-images.githubusercontent.com/104666550/175859651-1defa84f-3c28-40bd-9790-68b0530e745d.png)
+
+## Flap
+![flap](https://user-images.githubusercontent.com/104666550/175859469-b1fadce3-08a7-47f7-8bf9-c5e69edbc256.png)
+## Assembly
+![assembly](https://user-images.githubusercontent.com/104666550/175859287-873f97b4-ba04-48bc-a911-5df5ae1c1218.png)
 
 
 # Circuits
